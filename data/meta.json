@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-01T18:37:50+09:00",
+  "collected_at": "2026-12-03T01:30:03+09:00",
   "cctv_rows": 83072,
-  "cctv_valid_coord": 80532,
-  "pet_rows": 2102,
+  "cctv_valid_coord": 2606,
+  "pet_rows": 2086,
   "light_rows": 297198,
   "light_valid_coord": 295672,
-  "lamp_type_rows": 27
+  "lamp_type_rows": 26
 }
